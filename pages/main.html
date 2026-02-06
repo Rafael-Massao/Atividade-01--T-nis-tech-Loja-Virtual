@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-        <h1>Minha Loja digtal</h1>
+        <h1>Minha Loja digital</h1>
     </header>
     <br>
     <main>
@@ -18,15 +18,20 @@
             </section>
                 <section>
                     <img src="/images/tênis.png">
-                </section>
-                <br>           
+                </section>          
                 <p class="estrelas">⭐⭐⭐⭐⭐</p>    
                 <p class="preco">Preço Original: R$ <span id="preco-base">200</span></p>
                 <p class="desconto">Desconto de 10% aplicado!</p>
                 <hr>
-                <h3>Total: R$ <span id="preco-final">0</span></h3>
-                <h3>Total + Frete: R$ <span id="preco-frete">0</span></h3>
-                <button onclick="alert('Ainda não está a venda')">Confirmar compra</button>
+                <div id="totais">
+                    <section class="totais">
+                        <h3>Total: R$ <span id="preco-final">0</span></h3>
+                        <h3>Total + Frete: R$ <span id="preco-frete">0</span></h3>
+                    </section>
+                </div>
+                    <div class="area-compra">
+                        <button onclick="alert('Aguarde as notificações de entrega')">Confirmar compra</button>
+                    </div>      
             </article>
         </main>
     </section>
