@@ -101,7 +101,7 @@ button {
 }
 .desconto {
     -webkit-text-stroke: 1px black; 
-    text-shadow: 1px black; /* Versão padrão (menos compatível, mas boa prática incluir) */
+    text-shadow: 1px black;
     color: greenyellow;
     font-size: 30px;
 }
